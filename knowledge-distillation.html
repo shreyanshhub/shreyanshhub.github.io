@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>knowledge distillation is not just compression, ran a few experiments that no one told me to run</title>
+  <link rel="canonical" href="https://shreyanshhub.github.io/knowledge-distillation.html">
+  <meta name="citation_title" content="knowledge distillation is not just compression, ran a few experiments that no one told me to run">
+  <meta name="citation_author" content="Shreyansh Pathak">
+  <meta name="citation_publication_date" content="2026/05/30">
+  <meta name="citation_pdf_url" content="https://shreyanshhub.github.io/knowledge-distillation.pdf">
+  <style>body{max-width:42rem;margin:3rem auto;padding:0 1rem;line-height:1.55}h1{line-height:1.18}a{color:inherit}</style>
+</head>
+<body>
+<main>
+  <h1>knowledge distillation is not just compression, ran a few experiments that no one told me to run</h1>
+  <h3 class="citation_author"><a href="/">Shreyansh Pathak</a></h3>
+  <time datetime="2026-05-30">May 30, 2026</time>
+  <p><strong><a href="knowledge-distillation.pdf" type="application/pdf">Read the full article (PDF)</a></strong> · <a href="https://shhrreeyyy.bearblog.dev/knowledge-distillation-is-not-just-compression-ran-a-few-experiments-that-no-one-told-me-to-run/">Original blog post</a></p>
+  <h2>Abstract</h2>
+  <p>if distillation changes what the student learns, it should change the network’s internal structure. we should be able to see that change in the activations, in the representational geometry, and in what information is encoded at each depth.</p>
+  <p>teacher resnet18 trained to 94% on cifar10. baseline smallcnn trained with just crossentropy on hard labels got 87.61%. distilled smallcnn trained with knowledge distillation got 88.60%. the student has 242k parameters. the teacher has 11.17 million. you are compressing roughly 46x and losing about 5.4 percentage points of accuracy.</p>
+  <p><a href="/#writing">More technical writing</a></p>
+</main>
+</body>
+</html>
